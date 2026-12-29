@@ -1,0 +1,61 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+	<key>DelayForViewHierarchy</key>
+	<real>0.5</real>
+	<key>HeartbeatInterval</key>
+	<integer>120</integer>
+	<key>IdentityProviderAuthKey</key>
+	<dict>
+		<key>appleid</key>
+		<string>authorizationCode</string>
+	</dict>
+	<key>LaunchingExpireTime</key>
+	<integer>30</integer>
+	<key>LaunchingSchedule</key>
+	<integer>120</integer>
+	<key>NetworkReachabilityTargetHostName</key>
+	<string>apple.com</string>
+	<key>OpenURLList</key>
+	<array>
+		<string>itunes.apple.com</string>
+		<string>itms-appss</string>
+		<string>itms-apps</string>
+		<string>tel</string>
+		<string>sms</string>
+		<string>mailto</string>
+	</array>
+	<key>SDKVersion</key>
+	<string>2.85.0</string>
+	<key>ServerAPIVersion</key>
+	<string>v1.3.4</string>
+	<key>ServerAddresses</key>
+	<dict>
+		<key>alpha</key>
+		<array>
+			<string>wss://gslb-gamebase.alpha-nhncloudservice.com:11443/lh</string>
+			<string>wss://alpha-gslb-gamebase.nhngameplatform.com:11443/lh</string>
+		</array>
+		<key>beta</key>
+		<array>
+			<string>wss://gslb-gamebase.beta-nhncloudservice.com:11443/lh</string>
+		</array>
+		<key>real</key>
+		<array>
+			<string>wss://gslb-gamebase.nhncloudservice.com:11443/lh</string>
+			<string>wss://gslb-gamebase.nhngameplatform.com:11443/lh</string>
+		</array>
+	</dict>
+	<key>StoreCode</key>
+	<string>AS</string>
+	<key>WebsocketMaxRetryCount</key>
+	<integer>5</integer>
+	<key>WebsocketReadTimeout</key>
+	<integer>10</integer>
+	<key>WebsocketRetryInterval</key>
+	<real>0.5</real>
+	<key>WebsocketTimeout</key>
+	<integer>5</integer>
+</dict>
+</plist>
